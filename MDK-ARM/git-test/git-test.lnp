@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"git-test\startup_stm32f103xb.o"
+"git-test\main.o"
+"git-test\stm32f1xx_it.o"
+"git-test\stm32f1xx_hal_msp.o"
+"git-test\stm32f1xx_hal_gpio_ex.o"
+"git-test\stm32f1xx_hal_tim.o"
+"git-test\stm32f1xx_hal_tim_ex.o"
+"git-test\stm32f1xx_hal.o"
+"git-test\stm32f1xx_hal_rcc.o"
+"git-test\stm32f1xx_hal_rcc_ex.o"
+"git-test\stm32f1xx_hal_gpio.o"
+"git-test\stm32f1xx_hal_dma.o"
+"git-test\stm32f1xx_hal_cortex.o"
+"git-test\stm32f1xx_hal_pwr.o"
+"git-test\stm32f1xx_hal_flash.o"
+"git-test\stm32f1xx_hal_flash_ex.o"
+"git-test\stm32f1xx_hal_exti.o"
+"git-test\system_stm32f1xx.o"
+--strict --scatter "git-test\git-test.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "git-test.map" -o git-test\git-test.axf
